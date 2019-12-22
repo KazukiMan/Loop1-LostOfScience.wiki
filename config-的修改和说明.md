@@ -1,0 +1,205 @@
+* 大部分遵循格式：xx. aaa `bb` (cc)<br/>xx 为序号<br/>aaa 为config的行数（vim基准）<br/>`bb` 为修改后的config内容<br/>cc为解释
+
+### ic2.ini (ic2 工业mod)
+1. 145 `uuEnergyFactor = 10.0` (UU机能量消耗：1.0 -> 10.0，为默认的10倍，单位EU/10e-5 B)
+
+2. 161 `euPerChunk = 100.0` (区块加载器能量消耗：1 -> 100，为默认的100倍，单位EU/(chunk * tick))
+
+3. 178 `radioisotope = 0.5` (放射性同位素能量提供：1 -> 0.5，为默认的一半，当前能量为 32EU/tick)
+
+4. 188 `radioisotope = 0.5` (放射性同位素热量提供：1 -> 0.5，为默认的一半)
+
+5. 194 `wind = 0.3` (风力动能发生器提供动能：1 -> 0.3，为默认的0.3倍，现在一个风力动能发生器+动能发电机约能够发电 40 EU/t)
+
+6. 195`manual = 0.1`(手摇动能发生机提供动能：1 -> 0.1，为默认的0.1倍)
+
+7. 196 `steam = 1.4` (蒸汽动能发生提供能量：1 -> 1.4，为默认的1.4倍，本条调整相当于变相的提高了核电的发电，同时提高了蒸汽间的能源转化效率，现在一个24000HU/t的核电站约能够发电 1200EU/tick，在原版约为950EU/tick)
+
+8. 268 `volume = 0.25`(默认ic2设备音量：1 -> 0.25，为默认的0.25倍，调小了默认音量)
+
+[1] 1 tick = 1/16 second(秒)
+
+[2] B：流体/液体的单位，应该是block的意思(也就是一个通用流体单元=1block的流体)
+
+[3] 单位大小与转换遵循SI词头（国际单位制词头），即以10e3为倍数从大到小依次为 T -10e3 - G -10e3 - M -10e3 - K -10e3 - (原始单位) -10e3 - m
+
+
+
+
+### infernalmobs.cfg (infernal mob 精英怪mod)
+1. 10 `B:EntityWitch=true`
+
+12 `B:EntityZombieVillager=true` 
+
+(女巫和僵尸村民会默认生成精英怪)
+
+2. 17 `D:EntityCreeper=30.0`
+
+18 `D:EntityEnderman=60.0`
+
+19 `D:EntitySkeleton=30.0`
+
+20 `D:EntitySpider=25.0`
+
+21 `D:EntityWitch=50.0`
+
+22 `D:EntityZombie=30.0`
+
+23 `D:EntityZombieVillager=45.0`
+
+(苦力怕生命值从20.0调至30.0，末影人从40.0调至60.0，骷髅20.0调至30.0，蜘蛛16.0调至25.0，女巫26.0调至50.0，僵尸20.0调至30.0，僵尸村民20.0调至45.0)
+
+3. 44 `B:"MM_Ninja enabled"=false`
+
+50 `B:"MM_Sprint enabled"=false`
+
+53 `B:"MM_Vengeance enabled"=false`
+
+(关闭了精英怪出现忍者、瞬移和复仇属性)
+
+4. 59 `S:droppedItemIDsElite=chainmail_helmet,chainmail_chestplate,chainmail_leggings,chainmail_boots,cookie-4-12`
+
+60 `S:droppedItemIDsInfernal=diamond-2-4,iron_sword,iron_helmet,iron_chestplate,iron_leggings,iron_boots,ender_pearl-1-2,enchanted_book-1-2,experience_bottle-64`
+
+61 `S:droppedItemIDsUltra=diamond-0-1,iron_sword,chainmail_helmet,chainmail_chestplate,chainmail_leggings,chainmail_boots,golden_helmet,golden_chestplate,golden_leggings,golden_boots,golden_apple-0-1,blaze_powder-6-12,enchanted_book-0-1`
+
+(调整了精英怪掉落，
+
+普通级掉落：铁链护甲，4-12个不等的曲奇，2-6个附魔之瓶
+
+强力级掉落：0-1个钻石，铁剑，铁链护甲套，金套，0-1个金苹果，6-12个火药，0-1本附魔书，12-20个附魔之瓶
+
+地狱级掉落：2-4个钻石，铁套和铁剑，1-2个末影珍珠，1-2本附魔书，64个附魔之瓶
+
+)
+
+
+
+### levelhearts.cfg (levelhearts 等级提升血量mod)
+
+1. 8 `B:"Hardcore Mode"=true` (#Resets the player's progress after death. 死后将会重置血量)
+
+2. 20 `I:"Default Health"=6` (初始生命值调为了6点3颗心，致敬mite)
+
+3. 25 `I:"Level Ramp" <...`(调整了长心的等级)
+
+基础级别(同mite的增长等级，致敬致敬！)
+
+|等级|血量(心数)|
+|:---|:---|
+|0-4|6(3)|
+|5-9|8(4)|
+|10-14|10(5)|
+|15-19|12(6)|
+|20-24|14(7)|
+|25-29|16(8)|
+|30-34|18(9)|
+|35-44|20(10)|
+
+进阶级别
+
+|等级|血量(心数)|
+|:---|:---|
+|45-47|22(11)|
+|48-50|24(12)|
+|51-53|26(13)|
+|54-56|28(14)|
+|57-59|30(15)|
+|60-62|32(16)|
+|63-65|34(17)|
+|66-68|36(18)|
+|69-69|38(19)|
+|70-81|40(20)|
+
+霸主级别
+
+|等级|血量(心数)|
+|:---|:---|
+|82-82|42(21)|
+|84-85|44(22)|
+|86-87|46(23)|
+|88-89|48(24)|
+|90-91|50(25)|
+|92-93|52(26)|
+|94-95|54(27)|
+|96-97|56(28)|
+|98-99|58(29)|
+|100-|60(30)|
+
+
+
+
+### lootbags.cfg (lootbags 战利品袋mod)
+1. 13 `I:"1 Weighting Resolution"=10000` 概率计算时的分母改为了10000（我估计作者绝对把概率写成int了）
+
+16-30 行，怪物掉落礼品袋的概率
+
+|普通的|10%|
+|不寻常的|5%|
+|罕见|2%|
+|史诗|1%|
+|传奇|0.1%|
+
+2. 44-54
+`# Setting this to true will disable the weight reduction of enchanted items from imported tables.
+B:"Disable Enchantment Reduction"=true
+`
+
+`# Disables the bag opener from being crafted.
+B:"Disable Opener Recipe"=true
+`
+
+`# Disables the loot recycler from being crafted.
+B:"Disable Recycler Recipe"=true
+`
+
+`# Disables the bag storage from being crafted.
+B:"Disable Storage Recipe"=true
+`
+
+禁止了礼品袋的二次合成等处理
+
+3. 86 `minecraft:chests/simple_dungeon
+minecraft:chests/abandoned_mineshaft
+minecraft:chests/desert_pyramid
+minecraft:chests/jungle_temple
+minecraft:chests/jungle_temple_dispenser
+minecraft:chests/stronghold_corridor
+minecraft:chests/stronghold_crossing
+minecraft:chests/stronghold_library
+minecraft:chests/village_blacksmith
+minecraft:chests/end_city_treasure
+minecraft:chests/nether_bridge
+minecraft:chests/igloo_chest`
+
+删除了，礼品袋不会开出常规战利品了
+
+
+
+
+### Lootbags_BagConfig.cfg(lootbags 战利品袋mod)
+这个基本全部都改完了，
+
+主要包括了礼品袋里能够开出的东西
+
+普通礼品袋：0-5个腐肉，0-3个原木，10-20个箭矢，0-3个经验瓶
+
+不凡礼品袋：0-3个曲奇，0-3个石头，皮革套，石头剑，金苹果，2-5个经验瓶
+
+稀有礼品袋：0-3个苹果，0-3个黑曜石，金套，金剑，0-2个钻石，2-5个经验瓶
+
+史诗礼品袋：0-3个面包，0-3个基岩，铁链套，铁剑，0-2个钻石，4-10个经验瓶
+
+传奇礼品袋：0-3个面包，3-5个基岩，铁套，钻石剑，1-3个钻石，一组经验瓶
+
+
+
+### ToxicRain.cfg
+1. 10 `B:enabled=false` (关闭了解毒药)
+
+2. 53 `I:duration=600` (酸雨后的中毒效果持续时间从10秒提升至了30秒)
+
+3. 65 `I:checkTimeDivisor=200` (# ToxicRain checks whether the player should be poisoned once every xth tick. The performance impact of ToxicRain scales inversely with this value. [range: 1 ~ 2147483647, default: 5] 每10秒检测一次中毒，即在落雨后有10秒的躲雨时间)
+
+4. 78 `S:minFullness=0.5`(# Rain will only be toxic when the moon is at least this full. [range: 0.0 ~ 1.0, default: 0.0] 只有在半月到满月期间降雨会是酸雨)
+
