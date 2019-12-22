@@ -2,7 +2,7 @@
 （待补全）
 
 ### config具体修改内容
-reference：`site`
+reference：https://github.com/KazukiMan/Loop1-LostOfScience/wiki/config-%E7%9A%84%E4%BF%AE%E6%94%B9%E5%92%8C%E8%AF%B4%E6%98%8E
 
 
 ## 服务器的调整
