@@ -1,7 +1,49 @@
 ## 服务器mod列表
-（待补全）
+### 主体mod
 
-### config具体修改内容
+|mod名称|中文名称|简介|
+|:---|:---|:---|
+|AppleCore|苹果核/饥饿改革mod||
+|BiomesOPlenty|多种生态群戏||
+|deadlyworld|致命世界||
+|Erebus|混沌之地||
+|furniture|家具mod||
+|gravestone|墓碑mod||
+|HungerOverhaul|饥饿改革mod ||
+|industrialcraft2|ic2/工业mod||
+|InfernalMobs|精英怪||
+|InventoryTweaks|自动整理插件||
+|levelhearts|升级获得血量||
+|LootBags|战利品||
+|lostcities|失落的城市||
+|MonsterSwarm|怪物云集||
+|RoguelikeDungeons|冒险地牢||
+|SpiceOfLife|生活调味料 ||
+|TofuCraftReload|豆腐mod||
+|ToxicRain|酸雨mod||
+|Zombieawareness|僵尸意识||
+
+
+
+### 辅助mod
+#### CocoaInput
+cocoa输入（macOS和linux的中文输入修复）
+
+#### NotEnoughItems,CodeChickenLib,jei_1.12.2
+NEI套装，R键合成表
+
+#### coroutil
+主要mod的前置mod
+
+#### journeymap
+小地图插件，在玩具国客户端也给的是这个mod
+
+#### Hwyla
+Here's What You're Looking At 查看怪物血量和方块名称的一个mod
+
+
+
+### config具体修改内容参见
 reference：https://github.com/KazukiMan/Loop1-LostOfScience/wiki/config-%E7%9A%84%E4%BF%AE%E6%94%B9%E5%92%8C%E8%AF%B4%E6%98%8E
 
 
