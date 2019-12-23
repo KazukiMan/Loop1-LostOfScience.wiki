@@ -27,6 +27,14 @@ reference：https://github.com/KazukiMan/Loop1-LostOfScience/wiki/config-%E7%9A%
 7. （ESC -> 资源包）设为了默认加载资源包（材质包）
 
 
+### 服务器
+1. home个数设置为了10个
+
+2. tp延迟设置为了0秒，冷却时间设为了180秒
+
+3. 关闭了原版的tp指令，请使用`/tpa name`进行tp，并且需要对方输入`/tpaccept`接受
+
+
 
 
 ### ic2 工业2
