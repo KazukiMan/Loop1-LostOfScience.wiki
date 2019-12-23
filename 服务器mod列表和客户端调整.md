@@ -46,6 +46,9 @@ Here's What You're Looking At 查看怪物血量和方块名称的一个mod
 ### config具体修改内容参见
 reference：https://github.com/KazukiMan/Loop1-LostOfScience/wiki/config-%E7%9A%84%E4%BF%AE%E6%94%B9%E5%92%8C%E8%AF%B4%E6%98%8E
 
+<br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/>
+
 
 ## 服务器的调整
 为了平衡难度，服务器各mod原版的基础上，做了以下调整
